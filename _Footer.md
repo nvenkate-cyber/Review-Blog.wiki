@@ -1,1 +1,1 @@
-![AWS Screen Shot](https://ibb.co/QFxTqNr/Screen-Shot-2021-08-19-at-10.08.23-PM.png)
+![AWS Screenshot](https://ibb.co/QFxTqNr)
